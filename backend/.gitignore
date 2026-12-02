@@ -1,0 +1,38 @@
+# Secrets — never push this
+.env
+.secrets
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Cloned repos — can be huge, always regenerated
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI related
+.agents
+.cache
+.pycache
+.claude
+.knowledgebase
+.fastembed
+.qdrant
+models/
